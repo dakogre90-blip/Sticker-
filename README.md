@@ -1,5 +1,5 @@
 # ICEMAN AI CREATIVE STUDIO
-
+☣️😎🚫🖥️☠️🦠FUCK YOU 🤣😭
 Single-file HTML creative studio with embedded cyber artwork assets and a Flask/Gemini backend.
 
 ## Render deployment
